@@ -11,7 +11,7 @@ Current version is 1.6
 
 # Docker One-Click Deployment
 
-## Version 2.0, under improvement
+## Version 2.x, under improvement
 
 Default information
 
